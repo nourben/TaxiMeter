@@ -2,6 +2,9 @@
 
 const THEME_KEY = 'taximeter.theme';
 
+/** Nom affiché dans l'en-tête, à côté du logo (à changer ici si le site est renommé). */
+const SITE_NAME = 'TaxiMeter';
+
 const ICON_MOON =
   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
 const ICON_SUN =
@@ -33,9 +36,10 @@ function renderHeader() {
   if (!el) return;
   el.className = 'site-header';
   el.innerHTML = `
-    <a class="brand" href="index.html" aria-label="TaxiMeter — accueil">
-      <span class="brand-mark" aria-hidden="true">TX</span>
-      <span>TaxiMeter</span>
+    <a class="brand" href="index.html" aria-label="${SITE_NAME} — accueil">
+      <img class="brand-logo" src="img/logo.svg" alt="" width="50" height="38" />
+      <span class="brand-sep" aria-hidden="true"></span>
+      <span class="brand-name">${SITE_NAME}</span>
     </a>
     <button class="icon-btn" type="button" id="theme-toggle"></button>`;
 
