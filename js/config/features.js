@@ -6,4 +6,8 @@ export const FEATURES = {
   // « Proposer la course »). Désactivé le 27/11/2026 : éviter que les groupes qui se partagent
   // des courses s'en servent. Les liens de partage déjà envoyés s'ouvrent toujours.
   shareButton: false,
+
+  // Mesure d'audience Cloudflare Web Analytics (sans cookie, en plus de la mesure maison).
+  // Passer à false pour la couper. Le jeton du site est dans js/services/cloudflare-analytics.js.
+  cloudflareAnalytics: true,
 };

@@ -42,9 +42,10 @@
         <strong>Durée :</strong> le message transite par la base de données le temps de l’envoi, puis son contenu y est effacé. Il n’y reste qu’en cas d’échec d’envoi, 30 jours au maximum. L’e-mail reçu par l’éditeur est supprimé une fois votre demande traitée. Le service d’envoi Resend conserve de son côté une copie technique des e-mails envoyés pendant 30 jours, puis l’efface automatiquement.</p>
 
         <h2>3. Mesure d’audience</h2>
-        <p>Pour connaître approximativement le nombre de visiteurs et la fréquence de leurs visites, un identifiant aléatoire est enregistré dans le stockage local de votre navigateur (aucun cookie, aucun outil tiers). Il est envoyé avec la page consultée à notre base de données. Il ne contient aucune information sur vous, n’est jamais croisé avec d’autres données ni transmis à des tiers, et sert uniquement à produire des statistiques globales.<br />
+        <p>Pour connaître approximativement le nombre de visiteurs et la fréquence de leurs visites, un identifiant aléatoire est enregistré dans le stockage local de votre navigateur (aucun cookie). Il est envoyé avec la page consultée à notre base de données. Il ne contient aucune information sur vous, n’est jamais croisé avec d’autres données ni transmis à des tiers, et sert uniquement à produire des statistiques globales.<br />
         <strong>Durée :</strong> identifiant renouvelé au bout de 13 mois ; données de visite supprimées après 25 mois.<br />
-        Cette mesure relève de l’exemption de consentement prévue par la CNIL pour la mesure d’audience. Vous pouvez la refuser à tout moment :</p>
+        En complément, le service <strong>Cloudflare Web Analytics</strong> compte les pages vues de façon anonyme&nbsp;: il ne dépose aucun cookie, n’enregistre rien dans votre navigateur, ne vous suit pas d’un site à l’autre et ne conserve pas votre adresse IP. Il ne fournit que des totaux (pages consultées, pays, type d’appareil et de navigateur, site d’où vous venez).<br />
+        Cette mesure relève de l’exemption de consentement prévue par la CNIL pour la mesure d’audience. Vous pouvez la refuser à tout moment (le refus vaut pour les deux mesures) :</p>
         <p><button type="button" class="btn btn-sm" id="audience-toggle">Ne plus être compté</button> <span class="muted small" id="audience-state" role="status"></span></p>
         <p class="muted small">Pour savoir combien de visiteurs refusent la mesure, chaque clic sur ce bouton est compté, sans identifiant ni adresse IP : seuls le choix (refus ou réactivation) et la date sont enregistrés, puis supprimés après 25 mois.</p>
 
@@ -61,6 +62,7 @@
           <li><strong>Google</strong> (États-Unis) : calcul des distances (adresses saisies).</li>
           <li><strong>IGN</strong> (France) : suggestions d’adresses.</li>
           <li><strong>freeipapi.com</strong> (serveurs en Europe) : estimation de votre zone d’après votre adresse IP, pour mettre en avant les adresses proches (adresse IP non conservée par le site).</li>
+          <li><strong>Cloudflare</strong> (États-Unis) : mesure d’audience anonyme, sans cookie (Cloudflare Web Analytics).</li>
           <li><strong>Resend</strong> (États-Unis) : envoi par e-mail des messages du formulaire de contact (copie conservée 30 jours).</li>
         </ul>
         <p>Les transferts vers les États-Unis reposent sur les garanties prévues par le RGPD (cadre de protection des données UE–États-Unis ou clauses contractuelles types).</p>

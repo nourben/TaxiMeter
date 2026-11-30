@@ -104,3 +104,4 @@ import('./auto-update.js').then((m) => m.startAutoUpdate()).catch(() => {});
 
 // Mesure d'audience anonyme (chargée à part : une erreur ne doit pas casser la page)
 import('../services/visits.js').then((m) => m.trackPageView()).catch(() => {});
+import('../services/cloudflare-analytics.js').then((m) => m.startCloudflareAnalytics()).catch(() => {});
