@@ -121,26 +121,52 @@ h2 {
   gap: 12px;
 }
 
+/* Logo : voiture (img/logo.svg, utilisée en masque) + nom en texte,
+   couleur unie du texte : noir en thème clair, blanc en thème sombre. */
+@font-face {
+  font-family: 'Orbitron';
+  src: url('../fonts/orbitron-700.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
 .brand {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
   text-decoration: none;
-  font-weight: 700;
-  font-size: 1.15rem;
-  letter-spacing: -0.01em;
+  color: var(--text);
 }
 
-.brand-mark {
-  width: 32px;
-  height: 32px;
-  border-radius: 9px;
-  background: var(--accent);
-  color: var(--on-accent);
-  display: grid;
-  place-items: center;
-  font-size: 0.8rem;
-  font-weight: 800;
+.brand-logo {
+  display: block;
+  width: 50px;
+  aspect-ratio: 100 / 76;
+  background: currentColor;
+  -webkit-mask: url('../img/logo.svg') center / contain no-repeat;
+  mask: url('../img/logo.svg') center / contain no-repeat;
+}
+
+.brand-sep {
+  width: 1.5px;
+  align-self: stretch;
+  margin: 2px 0;
+  background: currentColor;
+}
+
+.brand-name {
+  font-family: 'Orbitron', 'Segoe UI', Arial, sans-serif;
+  font-weight: 700;
+  font-size: 1.3rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+@media (max-width: 360px) {
+  .brand { gap: 9px; }
+  .brand-logo { width: 42px; }
+  .brand-name { font-size: 1.1rem; }
 }
 
 .icon-btn {
